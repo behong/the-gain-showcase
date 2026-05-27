@@ -24,7 +24,7 @@ export const projects: Project[] = [
       en: "Hologram bot for storing trading ideas and stock knowledge. Ultra-fast data stream integrated."
     },
     techStack: ["NEXT.JS", "VERCEL", "CLOUDFLARE"],
-    link: "https://stockmemo.vercel.app/",
+    link: "https://hot.hongzi.us/",
     highlight: true, 
   },
   {
